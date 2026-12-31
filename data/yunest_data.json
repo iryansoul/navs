@@ -1,6 +1,6 @@
 {
   "settings": {
-    "siteName": "Navs",
+    "siteName": "飞机导航站",
     "siteLogo": "",
     "wallpaperType": "fixed",
     "wallpaperUrl": "https://img.072199.xyz/file/wallpaper/1773289345749.webp",
@@ -1737,5 +1737,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798732245676
+  "updatedAt": 1798732568621
 }
