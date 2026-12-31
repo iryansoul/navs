@@ -34,7 +34,15 @@
       "isHidden": false,
       "layout": "card",
       "id": "c_1798731575120",
-      "bookmarks": []
+      "bookmarks": [
+        {
+          "url": "https://openwrt.ai/?target=x86%2F64&id=generic",
+          "description": "Openwrt固件",
+          "title": "Openwrt固件",
+          "icon": "/api/icon-proxy?host=openwrt.ai",
+          "id": "b_1798731612860"
+        }
+      ]
     }
   ],
   "widgets": [
@@ -60,5 +68,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798731575120
+  "updatedAt": 1798731612860
 }
