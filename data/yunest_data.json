@@ -1687,7 +1687,7 @@
       "layout": "card",
       "isHidden": false,
       "title": "网盘解析",
-      "icon": "iconoir:internet",
+      "icon": "iconoir:cloud-download",
       "id": "c_1798731630013",
       "bookmarks": [
         {
@@ -1737,5 +1737,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798733414495
+  "updatedAt": 1798733428426
 }
