@@ -38,7 +38,18 @@
       "itemType": "widget",
       "widgetType": "clock",
       "size": "2x1"
+    },
+    {
+      "title": "Search",
+      "size": "2x1",
+      "widgetType": "search",
+      "showBackground": false,
+      "wrapLine": false,
+      "itemType": "widget",
+      "url": "",
+      "icon": "",
+      "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798714184333
+  "updatedAt": 1798714188273
 }
