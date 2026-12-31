@@ -1710,6 +1710,13 @@
           "title": "多云管理平台",
           "icon": "/api/icon-proxy?host=189.qaiu.top",
           "id": "b_1798731640224"
+        },
+        {
+          "url": "https://jav.xiaonuomi.ie.eu.org/",
+          "isPrivate": true,
+          "title": "JavBus API",
+          "icon": "/api/icon-proxy?host=jav.xiaonuomi.ie.eu.org",
+          "id": "b_1798733908009"
         }
       ]
     },
@@ -1767,5 +1774,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798733863226
+  "updatedAt": 1798733908009
 }
