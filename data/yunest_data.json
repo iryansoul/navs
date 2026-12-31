@@ -1747,6 +1747,13 @@
           "title": "JavBus API",
           "icon": "/api/icon-proxy?host=jav.xiaonuomi.ie.eu.org",
           "id": "b_1798733908009"
+        },
+        {
+          "url": "https://www.javbus.com/",
+          "title": "javbus",
+          "isPrivate": true,
+          "icon": "/api/icon-proxy?host=www.javbus.com",
+          "id": "b_1798733946338"
         }
       ]
     }
@@ -1774,5 +1781,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798733918886
+  "updatedAt": 1798733946338
 }
