@@ -1712,6 +1712,14 @@
           "id": "b_1798731640224"
         }
       ]
+    },
+    {
+      "title": "密码锁",
+      "icon": "iconoir:lock",
+      "isHidden": true,
+      "layout": "card",
+      "id": "c_1798733716434",
+      "bookmarks": []
     }
   ],
   "widgets": [
@@ -1737,5 +1745,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798733428426
+  "updatedAt": 1798733716434
 }
