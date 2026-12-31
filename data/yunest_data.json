@@ -27,7 +27,16 @@
     "cardWidth": 240,
     "bookmarkPageSize": 20
   },
-  "categories": [],
+  "categories": [
+    {
+      "title": "常用论坛",
+      "icon": "iconoir:internet",
+      "isHidden": false,
+      "layout": "card",
+      "id": "c_1798731575120",
+      "bookmarks": []
+    }
+  ],
   "widgets": [
     {
       "id": "w_default_clock",
@@ -51,5 +60,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798714246734
+  "updatedAt": 1798731575120
 }
