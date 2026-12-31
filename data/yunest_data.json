@@ -32,7 +32,7 @@
       "layout": "card",
       "isHidden": false,
       "title": "常用论坛",
-      "icon": "iconoir:internet",
+      "icon": "iconoir:community",
       "id": "c_1798731630001",
       "bookmarks": [
         {
@@ -1737,5 +1737,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798732966558
+  "updatedAt": 1798733262944
 }
