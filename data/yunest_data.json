@@ -1726,6 +1726,13 @@
           "isPrivate": true,
           "icon": "/api/icon-proxy?host=ltx.575210.xyz",
           "id": "b_1798733762821"
+        },
+        {
+          "url": "https://www.javdb.com",
+          "title": "javdb",
+          "isPrivate": true,
+          "icon": "/api/icon-proxy?host=www.javdb.com",
+          "id": "b_1798733788273"
         }
       ]
     }
@@ -1753,5 +1760,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798733762821
+  "updatedAt": 1798733788273
 }
