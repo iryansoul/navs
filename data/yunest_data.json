@@ -1348,7 +1348,7 @@
       "layout": "card",
       "isHidden": false,
       "title": "各种小店",
-      "icon": "iconoir:internet",
+      "icon": "iconoir:shop",
       "id": "c_1798731630008",
       "bookmarks": [
         {
@@ -1737,5 +1737,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798733342501
+  "updatedAt": 1798733362271
 }
