@@ -1719,7 +1719,15 @@
       "isHidden": true,
       "layout": "card",
       "id": "c_1798733716434",
-      "bookmarks": []
+      "bookmarks": [
+        {
+          "url": "https://ltx.575210.xyz",
+          "title": "LTX站",
+          "isPrivate": true,
+          "icon": "/api/icon-proxy?host=ltx.575210.xyz",
+          "id": "b_1798733762821"
+        }
+      ]
     }
   ],
   "widgets": [
@@ -1745,5 +1753,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798733716434
+  "updatedAt": 1798733762821
 }
