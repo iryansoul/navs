@@ -1733,6 +1733,13 @@
           "isPrivate": true,
           "icon": "/api/icon-proxy?host=www.javdb.com",
           "id": "b_1798733788273"
+        },
+        {
+          "url": "https://2048.info/",
+          "title": "2048导航站",
+          "isPrivate": true,
+          "icon": "/api/icon-proxy?host=2048.info",
+          "id": "b_1798733863226"
         }
       ]
     }
@@ -1760,5 +1767,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798733788273
+  "updatedAt": 1798733863226
 }
