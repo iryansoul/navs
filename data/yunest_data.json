@@ -421,7 +421,7 @@
       "layout": "card",
       "isHidden": false,
       "title": "常用工具",
-      "icon": "iconoir:internet",
+      "icon": "iconoir:tools",
       "id": "c_1798731630003",
       "bookmarks": [
         {
@@ -801,7 +801,7 @@
       "layout": "card",
       "isHidden": false,
       "title": "各种小鸡",
-      "icon": "iconoir:internet",
+      "icon": "iconoir:server",
       "id": "c_1798731630004",
       "bookmarks": [
         {
@@ -1737,5 +1737,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798733286148
+  "updatedAt": 1798733306820
 }
