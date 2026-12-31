@@ -1392,7 +1392,7 @@
       "layout": "card",
       "isHidden": false,
       "title": "计算题生成",
-      "icon": "iconoir:internet",
+      "icon": "iconoir:calculator",
       "id": "c_1798731630009",
       "bookmarks": [
         {
@@ -1478,7 +1478,7 @@
       "layout": "card",
       "isHidden": false,
       "title": "AI",
-      "icon": "iconoir:internet",
+      "icon": "iconoir:brain",
       "id": "c_1798731630010",
       "bookmarks": [
         {
@@ -1737,5 +1737,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798733362271
+  "updatedAt": 1798733393411
 }
