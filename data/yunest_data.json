@@ -23,11 +23,1697 @@
     "showWeather": true,
     "weatherLocation": "阿克苏",
     "weatherTransparent": true,
-    "cardHeight": 80,
-    "cardWidth": 240,
+    "cardHeight": 70,
+    "cardWidth": 230,
     "bookmarkPageSize": 20
   },
-  "categories": [],
+  "categories": [
+    {
+      "layout": "card",
+      "isHidden": false,
+      "title": "常用论坛",
+      "icon": "iconoir:internet",
+      "id": "c_1798731630001",
+      "bookmarks": [
+        {
+          "url": "https://www.freedidi.com/",
+          "description": "",
+          "title": "零度博客",
+          "icon": "/api/icon-proxy?host=www.freedidi.com",
+          "id": "b_1798731640001"
+        },
+        {
+          "url": "https://mi-d.cn/1194",
+          "description": "",
+          "title": "米多贝克",
+          "icon": "/api/icon-proxy?host=mi-d.cn",
+          "id": "b_1798731640002"
+        },
+        {
+          "url": "https://www.riskbird.com/",
+          "description": "",
+          "title": "风鸟企业查询平台",
+          "icon": "/api/icon-proxy?host=www.riskbird.com",
+          "id": "b_1798731640003"
+        },
+        {
+          "url": "https://www.tear.cc/",
+          "description": "",
+          "title": "分享社区",
+          "icon": "/api/icon-proxy?host=www.tear.cc",
+          "id": "b_1798731640004"
+        },
+        {
+          "url": "https://www.zfj1441.com/p/%E6%9B%B4%E6%94%B9fusion360%E9%BB%98%E8%AE%A4%E5%AE%89%E8%A3%85%E4%BD%8D%E7%BD%AE/",
+          "description": "",
+          "title": "更改fusion360默认安装位置",
+          "icon": "/api/icon-proxy?host=www.zfj1441.com",
+          "id": "b_1798731640005"
+        },
+        {
+          "url": "https://www.oprx.top/",
+          "description": "",
+          "title": "OprX路由器固件",
+          "icon": "/api/icon-proxy?host=www.oprx.top",
+          "id": "b_1798731640006"
+        },
+        {
+          "url": "https://javpcn.com/",
+          "description": "",
+          "title": "jav交流",
+          "icon": "/api/icon-proxy?host=javpcn.com",
+          "id": "b_1798731640007"
+        },
+        {
+          "url": "https://nav.miooku.com/#/",
+          "description": "",
+          "title": "次元甜风集导航",
+          "icon": "/api/icon-proxy?host=nav.miooku.com",
+          "id": "b_1798731640008"
+        },
+        {
+          "url": "https://www.idcquery.com/",
+          "description": "",
+          "title": "MJJ导盲犬",
+          "icon": "/api/icon-proxy?host=www.idcquery.com",
+          "id": "b_1798731640009"
+        },
+        {
+          "url": "https://518855.xyz/",
+          "description": "",
+          "title": "MJJ导航",
+          "icon": "/api/icon-proxy?host=518855.xyz",
+          "id": "b_1798731640010"
+        },
+        {
+          "url": "https://zmkk.fun/",
+          "description": "",
+          "title": "康康资源",
+          "icon": "/api/icon-proxy?host=zmkk.fun",
+          "id": "b_1798731640011"
+        },
+        {
+          "url": "https://razeen.me/",
+          "description": "",
+          "title": "razeen的博客",
+          "icon": "/api/icon-proxy?host=razeen.me",
+          "id": "b_1798731640012"
+        },
+        {
+          "url": "https://appscross.com/",
+          "description": "",
+          "title": "老E的博客",
+          "icon": "/api/icon-proxy?host=appscross.com",
+          "id": "b_1798731640013"
+        },
+        {
+          "url": "https://limbopro.com/",
+          "description": "",
+          "title": "毒奶",
+          "icon": "/api/icon-proxy?host=limbopro.com",
+          "id": "b_1798731640014"
+        },
+        {
+          "url": "https://www.right.com.cn/forum/",
+          "description": "",
+          "title": "恩山无线论坛",
+          "icon": "/api/icon-proxy?host=www.right.com.cn",
+          "id": "b_1798731640015"
+        },
+        {
+          "url": "https://histb.com/",
+          "description": "",
+          "title": "海纳思",
+          "icon": "/api/icon-proxy?host=histb.com",
+          "id": "b_1798731640016"
+        },
+        {
+          "url": "https://bbs.hassbian.com/",
+          "description": "",
+          "title": "海思彼岸",
+          "icon": "/api/icon-proxy?host=bbs.hassbian.com",
+          "id": "b_1798731640017"
+        },
+        {
+          "url": "https://v.xss.sx/pass-wall/warp",
+          "description": "",
+          "title": "花墨世界",
+          "icon": "/api/icon-proxy?host=v.xss.sx",
+          "id": "b_1798731640018"
+        },
+        {
+          "url": "https://www.geekxw.top/",
+          "description": "",
+          "title": "PVE折腾日记",
+          "icon": "/api/icon-proxy?host=www.geekxw.top",
+          "id": "b_1798731640019"
+        },
+        {
+          "url": "https://ooovps.com/",
+          "description": "",
+          "title": "米粒博客",
+          "icon": "/api/icon-proxy?host=ooovps.com",
+          "id": "b_1798731640020"
+        },
+        {
+          "url": "https://www.openos.org/",
+          "description": "",
+          "title": "openos群晖论坛",
+          "icon": "/api/icon-proxy?host=www.openos.org",
+          "id": "b_1798731640021"
+        },
+        {
+          "url": "https://rrorg.cn/",
+          "description": "",
+          "title": "黑群晖",
+          "icon": "/api/icon-proxy?host=rrorg.cn",
+          "id": "b_1798731640022"
+        },
+        {
+          "url": "https://club.excelhome.net/",
+          "description": "",
+          "title": "Excel论坛",
+          "icon": "/api/icon-proxy?host=club.excelhome.net",
+          "id": "b_1798731640023"
+        },
+        {
+          "url": "https://hostloc.com",
+          "description": "",
+          "title": "主机论坛",
+          "icon": "/api/icon-proxy?host=hostloc.com",
+          "id": "b_1798731640024"
+        },
+        {
+          "url": "https://loc.mdzic.com/",
+          "description": "",
+          "title": "主机交流站-镜像",
+          "icon": "/api/icon-proxy?host=loc.mdzic.com",
+          "id": "b_1798731640025"
+        },
+        {
+          "url": "http://b.r88r.top",
+          "description": "",
+          "title": "文献虫",
+          "icon": "/api/icon-proxy?host=b.r88r.top",
+          "id": "b_1798731640026"
+        },
+        {
+          "url": "https://blog.ddsrem.com/",
+          "description": "",
+          "title": "小雅Alist",
+          "icon": "/api/icon-proxy?host=blog.ddsrem.com",
+          "id": "b_1798731640027"
+        },
+        {
+          "url": "https://www.dogfight360.com/",
+          "description": "",
+          "title": "羽翼城个人博客",
+          "icon": "/api/icon-proxy?host=www.dogfight360.com",
+          "id": "b_1798731640028"
+        },
+        {
+          "url": "https://wp.gxnas.com/",
+          "description": "",
+          "title": "gxnas",
+          "icon": "/api/icon-proxy?host=wp.gxnas.com",
+          "id": "b_1798731640029"
+        },
+        {
+          "url": "https://nodeseek.cc/",
+          "description": "",
+          "title": "主机论坛",
+          "icon": "/api/icon-proxy?host=nodeseek.cc",
+          "id": "b_1798731640030"
+        },
+        {
+          "url": "https://nodeloc.com/latest?order=created",
+          "description": "",
+          "title": "nodeloc",
+          "icon": "/api/icon-proxy?host=nodeloc.com",
+          "id": "b_1798731640031"
+        },
+        {
+          "url": "https://www.52pojie.cn/",
+          "description": "",
+          "title": "52破解",
+          "icon": "/api/icon-proxy?host=www.52pojie.cn",
+          "id": "b_1798731640032"
+        },
+        {
+          "url": "https://www.weigeshare.cc.cd/wrt/",
+          "description": "",
+          "title": "OpenWrt 固件在线定制",
+          "icon": "/api/icon-proxy?host=www.weigeshare.cc.cd",
+          "id": "b_1798731640033"
+        },
+        {
+          "url": "https://openwrt.ai/?target=x86%2F64&id=generic",
+          "description": "",
+          "title": "openwt固件生成",
+          "icon": "/api/icon-proxy?host=openwrt.ai",
+          "id": "b_1798731640034"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "isHidden": false,
+      "title": "云服务类",
+      "icon": "iconoir:internet",
+      "id": "c_1798731630002",
+      "bookmarks": [
+        {
+          "url": "https://infini-cloud.net/en/developer_servers.html",
+          "description": "",
+          "title": "infini-cloud",
+          "icon": "/api/icon-proxy?host=infini-cloud.net",
+          "id": "b_1798731640035"
+        },
+        {
+          "url": "https://registry.kevsrv.me/dashboard",
+          "description": "",
+          "title": "ae.kg域名",
+          "icon": "/api/icon-proxy?host=registry.kevsrv.me",
+          "id": "b_1798731640036"
+        },
+        {
+          "url": "https://domain.stackryze.com/",
+          "description": "",
+          "title": "域名",
+          "icon": "/api/icon-proxy?host=domain.stackryze.com",
+          "id": "b_1798731640037"
+        },
+        {
+          "url": "https://www.alibabacloud.com/zh/product?_p_lc=1",
+          "description": "",
+          "title": "阿里云国际版",
+          "icon": "/api/icon-proxy?host=www.alibabacloud.com",
+          "id": "b_1798731640038"
+        },
+        {
+          "url": "https://dash.cloudflare.com/login",
+          "description": "",
+          "title": "Cloudflare",
+          "icon": "/api/icon-proxy?host=dash.cloudflare.com",
+          "id": "b_1798731640039"
+        },
+        {
+          "url": "https://dns.he.net/",
+          "description": "",
+          "title": "HE",
+          "icon": "/api/icon-proxy?host=dns.he.net",
+          "id": "b_1798731640040"
+        },
+        {
+          "url": "https://edgeone.ai/zh/login?s_url=https://console.tencentcloud.com/edgeone",
+          "description": "",
+          "title": "edgeone",
+          "icon": "/api/icon-proxy?host=edgeone.ai",
+          "id": "b_1798731640041"
+        },
+        {
+          "url": "https://www.spaceship.com/",
+          "description": "",
+          "title": "spaceship域名注册",
+          "icon": "/api/icon-proxy?host=www.spaceship.com",
+          "id": "b_1798731640042"
+        },
+        {
+          "url": "https://my.dnshe.com/",
+          "description": "",
+          "title": "免费域名",
+          "icon": "/api/icon-proxy?host=my.dnshe.com",
+          "id": "b_1798731640043"
+        },
+        {
+          "url": "https://ssl.host.mw/certificate/apply",
+          "description": "",
+          "title": "SSL免费申请",
+          "icon": "/api/icon-proxy?host=ssl.host.mw",
+          "id": "b_1798731640044"
+        },
+        {
+          "url": "https://developer.huaweicloud.com/space/devportal/desktop?ticket=ST-95244727-YoCSs4bblvpCvxjyLaLJchmo-sso&locale=zh-cn",
+          "description": "",
+          "title": "华为云",
+          "icon": "/api/icon-proxy?host=developer.huaweicloud.com",
+          "id": "b_1798731640045"
+        },
+        {
+          "url": "https://replit.com/",
+          "description": "",
+          "title": "replit",
+          "icon": "/api/icon-proxy?host=replit.com",
+          "id": "b_1798731640046"
+        },
+        {
+          "url": "https://app.netlify.com/",
+          "description": "",
+          "title": "netlify",
+          "icon": "/api/icon-proxy?host=app.netlify.com",
+          "id": "b_1798731640047"
+        },
+        {
+          "url": "https://vercel.com/",
+          "description": "",
+          "title": "vercel",
+          "icon": "/api/icon-proxy?host=vercel.com",
+          "id": "b_1798731640048"
+        },
+        {
+          "url": "https://zerossl.com",
+          "description": "",
+          "title": "zerossl",
+          "icon": "/api/icon-proxy?host=zerossl.com",
+          "id": "b_1798731640049"
+        },
+        {
+          "url": "https://dynv6.com/",
+          "description": "",
+          "title": "V6域名",
+          "icon": "/api/icon-proxy?host=dynv6.com",
+          "id": "b_1798731640050"
+        },
+        {
+          "url": "https://nic.eu.org",
+          "description": "",
+          "title": "EU免费域名",
+          "icon": "/api/icon-proxy?host=nic.eu.org",
+          "id": "b_1798731640051"
+        },
+        {
+          "url": "https://domain.digitalplat.org/",
+          "description": "",
+          "title": "US.KG免费域名",
+          "icon": "/api/icon-proxy?host=domain.digitalplat.org",
+          "id": "b_1798731640052"
+        },
+        {
+          "url": "https://www.cloudns.net/",
+          "description": "",
+          "title": "cloudns",
+          "icon": "/api/icon-proxy?host=www.cloudns.net",
+          "id": "b_1798731640053"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "isHidden": false,
+      "title": "常用工具",
+      "icon": "iconoir:internet",
+      "id": "c_1798731630003",
+      "bookmarks": [
+        {
+          "url": "https://pan.365wp.top/",
+          "description": "",
+          "title": "聚合网盘搜索",
+          "icon": "/api/icon-proxy?host=pan.365wp.top",
+          "id": "b_1798731640054"
+        },
+        {
+          "url": "https://ktsh.org/662.html",
+          "description": "",
+          "title": "FinalShell连上openwrt后文件这里没有显示",
+          "icon": "/api/icon-proxy?host=ktsh.org",
+          "id": "b_1798731640055"
+        },
+        {
+          "url": "https://www.minesweeper.cn/",
+          "description": "",
+          "title": "扫雷",
+          "icon": "/api/icon-proxy?host=www.minesweeper.cn",
+          "id": "b_1798731640056"
+        },
+        {
+          "url": "https://oxidns.org/quickstart/",
+          "description": "",
+          "title": "OxiDNS",
+          "icon": "/api/icon-proxy?host=oxidns.org",
+          "id": "b_1798731640057"
+        },
+        {
+          "url": "https://deeprouter.org/article/mosdns-config-with-no-leak",
+          "description": "",
+          "title": "自用无泄露MosDNS规则分享",
+          "icon": "/api/icon-proxy?host=deeprouter.org",
+          "id": "b_1798731640058"
+        },
+        {
+          "url": "https://flac.music.hi.cn/",
+          "description": "",
+          "title": "无损音乐下载",
+          "icon": "/api/icon-proxy?host=flac.music.hi.cn",
+          "id": "b_1798731640059"
+        },
+        {
+          "url": "https://help.quanshan.cn/pve-assist/#top",
+          "description": "",
+          "title": "PVE一键管理工具",
+          "icon": "/api/icon-proxy?host=help.quanshan.cn",
+          "id": "b_1798731640060"
+        },
+        {
+          "url": "https://scriptcat.org/zh-CN",
+          "description": "",
+          "title": "猫脚本",
+          "icon": "/api/icon-proxy?host=scriptcat.org",
+          "id": "b_1798731640061"
+        },
+        {
+          "url": "https://www.winos.me/?s=lopatkin",
+          "description": "",
+          "title": "精简版win10",
+          "icon": "/api/icon-proxy?host=www.winos.me",
+          "id": "b_1798731640062"
+        },
+        {
+          "url": "https://www.imsdn.cn/",
+          "description": "",
+          "title": "系统",
+          "icon": "/api/icon-proxy?host=www.imsdn.cn",
+          "id": "b_1798731640063"
+        },
+        {
+          "url": "https://accforum.com/posts/cmqs3qya2039oo10tqonzflw7",
+          "description": "",
+          "title": "避免账号意外丢失",
+          "icon": "/api/icon-proxy?host=accforum.com",
+          "id": "b_1798731640064"
+        },
+        {
+          "url": "https://cloud.tencent.com/developer/article/2520225",
+          "description": "",
+          "title": "NPS安装教程",
+          "icon": "/api/icon-proxy?host=cloud.tencent.com",
+          "id": "b_1798731640065"
+        },
+        {
+          "url": "https://convert.looby.dpdns.org/",
+          "description": "",
+          "title": "订阅转换",
+          "icon": "/api/icon-proxy?host=convert.looby.dpdns.org",
+          "id": "b_1798731640066"
+        },
+        {
+          "url": "https://mtom.top/archives/OpenWrt%E4%BD%BF%E7%94%A8Sing-Box%E6%8F%92%E4%BB%B6Homeproxy%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E5%88%86%E6%B5%81%E9%85%8D%E7%BD%AE/",
+          "description": "",
+          "title": "Homeproxy设置",
+          "icon": "/api/icon-proxy?host=mtom.top",
+          "id": "b_1798731640067"
+        },
+        {
+          "url": "https://blog.kksm.dpdns.org/feed/3",
+          "description": "",
+          "title": "普通 VPS全自动套用全球住宅 IP与智能分流教程",
+          "icon": "/api/icon-proxy?host=blog.kksm.dpdns.org",
+          "id": "b_1798731640068"
+        },
+        {
+          "url": "https://office.965007.xyz/",
+          "description": "",
+          "title": "office自助注册",
+          "icon": "/api/icon-proxy?host=office.965007.xyz",
+          "id": "b_1798731640069"
+        },
+        {
+          "url": "https://frp.moe.yun",
+          "description": "",
+          "title": "FRP",
+          "icon": "/api/icon-proxy?host=frp.moe.yun",
+          "id": "b_1798731640070"
+        },
+        {
+          "url": "https://itc.suibe.edu.cn/2024/0319/c16967a168678/page.htm",
+          "description": "",
+          "title": "常用字体（方正小标宋简体、仿宋GB2312、楷体GB2312）下载",
+          "icon": "/api/icon-proxy?host=itc.suibe.edu.cn",
+          "id": "b_1798731640071"
+        },
+        {
+          "url": "https://charlespikachu.github.io/musicsquare/",
+          "description": "",
+          "title": "皮卡丘的音乐站",
+          "icon": "/api/icon-proxy?host=charlespikachu.github.io",
+          "id": "b_1798731640072"
+        },
+        {
+          "url": "https://post.smzdm.com/p/a96eged7/",
+          "description": "",
+          "title": "群晖套件，无损迁移攻略！白群、黑群都可使用，终于不用担心丢数据了~",
+          "icon": "/api/icon-proxy?host=post.smzdm.com",
+          "id": "b_1798731640073"
+        },
+        {
+          "url": "https://www.zhihu.com/tardis/zm/art/432478315?source_id=1005",
+          "description": "",
+          "title": "VLAN交换机设置教程一：单线复用，Mesh组网单线复用",
+          "icon": "/api/icon-proxy?host=www.zhihu.com",
+          "id": "b_1798731640074"
+        },
+        {
+          "url": "https://blog.csdn.net/M_Talen/article/details/136970417",
+          "description": "",
+          "title": "使用AList进行网盘挂载并配合Aria2实现离线下载",
+          "icon": "/api/icon-proxy?host=blog.csdn.net",
+          "id": "b_1798731640075"
+        },
+        {
+          "url": "https://y2b.455556.xyz/",
+          "description": "",
+          "title": "YTB在线解析",
+          "icon": "/api/icon-proxy?host=y2b.455556.xyz",
+          "id": "b_1798731640076"
+        },
+        {
+          "url": "https://doc.oplist.org/",
+          "description": "",
+          "title": "openlist",
+          "icon": "/api/icon-proxy?host=doc.oplist.org",
+          "id": "b_1798731640077"
+        },
+        {
+          "url": "https://greasyfork.org/zh-CN/scripts/412245-github-enhancement-high-speed-download",
+          "description": "",
+          "title": "油猴GitHub高速下载",
+          "icon": "/api/icon-proxy?host=greasyfork.org",
+          "id": "b_1798731640078"
+        },
+        {
+          "url": "https://spk.520810.xyz:666/?arch=broadwell",
+          "description": "",
+          "title": "云梦套件源中心",
+          "icon": "/api/icon-proxy?host=spk.520810.xyz",
+          "id": "b_1798731640079"
+        },
+        {
+          "url": "https://pearocr.com/#/",
+          "description": "",
+          "title": "在线图片转文字",
+          "icon": "/api/icon-proxy?host=pearocr.com",
+          "id": "b_1798731640080"
+        },
+        {
+          "url": "https://osgeo.cn/app/s2957/",
+          "description": "",
+          "title": "ppm和百分比在线换算工具",
+          "icon": "/api/icon-proxy?host=osgeo.cn",
+          "id": "b_1798731640081"
+        },
+        {
+          "url": "https://down.foodmate.net/standard/",
+          "description": "",
+          "title": "食品伙伴网标准下载",
+          "icon": "/api/icon-proxy?host=down.foodmate.net",
+          "id": "b_1798731640082"
+        },
+        {
+          "url": "https://lucky666.cn/",
+          "description": "",
+          "title": "luck大吉",
+          "icon": "/api/icon-proxy?host=lucky666.cn",
+          "id": "b_1798731640083"
+        },
+        {
+          "url": "https://favicon.im/zh/",
+          "description": "",
+          "title": "图标获取网站",
+          "icon": "/api/icon-proxy?host=favicon.im",
+          "id": "b_1798731640084"
+        },
+        {
+          "url": "https://pan.iossq.top/",
+          "description": "",
+          "title": "IOS神器",
+          "icon": "/api/icon-proxy?host=pan.iossq.top",
+          "id": "b_1798731640085"
+        },
+        {
+          "url": "https://trackers.run/",
+          "description": "",
+          "title": "热门trackers",
+          "icon": "/api/icon-proxy?host=trackers.run",
+          "id": "b_1798731640086"
+        },
+        {
+          "url": "https://pixpin.cn/",
+          "description": "",
+          "title": "截图工具",
+          "icon": "/api/icon-proxy?host=pixpin.cn",
+          "id": "b_1798731640087"
+        },
+        {
+          "url": "https://sub.ffq.la",
+          "description": "",
+          "title": "订阅转换",
+          "icon": "/api/icon-proxy?host=sub.ffq.la",
+          "id": "b_1798731640088"
+        },
+        {
+          "url": "https://sub.789.st/",
+          "description": "",
+          "title": "订阅转换",
+          "icon": "/api/icon-proxy?host=sub.789.st",
+          "id": "b_1798731640089"
+        },
+        {
+          "url": "https://www.whosneo.com/wireguard-openwrt-ipv6/",
+          "description": "",
+          "title": "wireguard组网",
+          "icon": "/api/icon-proxy?host=www.whosneo.com",
+          "id": "b_1798731640090"
+        },
+        {
+          "url": "https://kejilion.sh/index-zh-CN.html",
+          "description": "",
+          "title": "科技龙脚本",
+          "icon": "/api/icon-proxy?host=kejilion.sh",
+          "id": "b_1798731640091"
+        },
+        {
+          "url": "https://linuxmirrors.cn/",
+          "description": "",
+          "title": "一键换源",
+          "icon": "/api/icon-proxy?host=linuxmirrors.cn",
+          "id": "b_1798731640092"
+        },
+        {
+          "url": "https://666666.dev/",
+          "description": "",
+          "title": "工具箱",
+          "icon": "/api/icon-proxy?host=666666.dev",
+          "id": "b_1798731640093"
+        },
+        {
+          "url": "https://p3terx.com/archives/aria2-oneclick-installation-management-script.html#google_vignette",
+          "description": "",
+          "title": "Aria2",
+          "icon": "/api/icon-proxy?host=p3terx.com",
+          "id": "b_1798731640094"
+        },
+        {
+          "url": "https://cobalt.tools/",
+          "description": "",
+          "title": "在线下载",
+          "icon": "/api/icon-proxy?host=cobalt.tools",
+          "id": "b_1798731640095"
+        },
+        {
+          "url": "https://downloadhd.net/#",
+          "description": "",
+          "title": "在线下载",
+          "icon": "/api/icon-proxy?host=downloadhd.net",
+          "id": "b_1798731640096"
+        },
+        {
+          "url": "https://taoiptv.com/",
+          "description": "",
+          "title": "IPTV淘",
+          "icon": "/api/icon-proxy?host=taoiptv.com",
+          "id": "b_1798731640097"
+        },
+        {
+          "url": "https://isus.cc/frontend/",
+          "description": "",
+          "title": "IPTV探测",
+          "icon": "/api/icon-proxy?host=isus.cc",
+          "id": "b_1798731640098"
+        },
+        {
+          "url": "https://tonkiang.us/",
+          "description": "",
+          "title": "IPTV探查",
+          "icon": "/api/icon-proxy?host=tonkiang.us",
+          "id": "b_1798731640099"
+        },
+        {
+          "url": "https://www.chajianxw.com/",
+          "description": "",
+          "title": "chrome插件小屋",
+          "icon": "/api/icon-proxy?host=www.chajianxw.com",
+          "id": "b_1798731640100"
+        },
+        {
+          "url": "https://www.shodan.io/",
+          "description": "",
+          "title": "shodan",
+          "icon": "/api/icon-proxy?host=www.shodan.io",
+          "id": "b_1798731640101"
+        },
+        {
+          "url": "https://quake.360.net/quake/#/index",
+          "description": "",
+          "title": "360quake",
+          "icon": "/api/icon-proxy?host=quake.360.net",
+          "id": "b_1798731640102"
+        },
+        {
+          "url": "https://www.zoomeye.org/",
+          "description": "",
+          "title": "zoomeye",
+          "icon": "/api/icon-proxy?host=www.zoomeye.org",
+          "id": "b_1798731640103"
+        },
+        {
+          "url": "https://fofa.info/",
+          "description": "",
+          "title": "fofa",
+          "icon": "/api/icon-proxy?host=fofa.info",
+          "id": "b_1798731640104"
+        },
+        {
+          "url": "https://gf.qytechs.cn/zh-CN",
+          "description": "",
+          "title": "油猴反代",
+          "icon": "/api/icon-proxy?host=gf.qytechs.cn",
+          "id": "b_1798731640105"
+        },
+        {
+          "url": "https://greasyfork.org/zh-CN",
+          "description": "",
+          "title": "油猴",
+          "icon": "/api/icon-proxy?host=greasyfork.org",
+          "id": "b_1798731640106"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "isHidden": false,
+      "title": "各种小鸡",
+      "icon": "iconoir:internet",
+      "id": "c_1798731630004",
+      "bookmarks": [
+        {
+          "url": "https://www.vyidc.top/",
+          "description": "",
+          "title": "帷云",
+          "icon": "/api/icon-proxy?host=www.vyidc.top",
+          "id": "b_1798731640107"
+        },
+        {
+          "url": "https://vpsknow.com/",
+          "description": "",
+          "title": "vpsknow",
+          "icon": "/api/icon-proxy?host=vpsknow.com",
+          "id": "b_1798731640108"
+        },
+        {
+          "url": "https://shlii.io/",
+          "description": "",
+          "title": "shlii小鸡",
+          "icon": "/api/icon-proxy?host=shlii.io",
+          "id": "b_1798731640109"
+        },
+        {
+          "url": "https://xiaocaiwen.eu.org/",
+          "description": "",
+          "title": "小菜云",
+          "icon": "/api/icon-proxy?host=xiaocaiwen.eu.org",
+          "id": "b_1798731640110"
+        },
+        {
+          "url": "https://hidashimora.github.io/free-vpn-anti-rkn/",
+          "description": "",
+          "title": "free",
+          "icon": "/api/icon-proxy?host=hidashimora.github.io",
+          "id": "b_1798731640111"
+        },
+        {
+          "url": "https://github.com/mack-a/v2ray-agent",
+          "description": "",
+          "title": "一键脚本",
+          "icon": "/api/icon-proxy?host=github.com",
+          "id": "b_1798731640112"
+        },
+        {
+          "url": "https://idc-new.ulzix.com/",
+          "description": "",
+          "title": "UlziX 云服务",
+          "icon": "/api/icon-proxy?host=idc-new.ulzix.com",
+          "id": "b_1798731640113"
+        },
+        {
+          "url": "https://www.nodeseek.com/post-54366-1",
+          "description": "",
+          "title": "NAT机商家合集",
+          "icon": "/api/icon-proxy?host=www.nodeseek.com",
+          "id": "b_1798731640114"
+        },
+        {
+          "url": "https://www.disxcloud.com/",
+          "description": "",
+          "title": "优丰互联",
+          "icon": "/api/icon-proxy?host=www.disxcloud.com",
+          "id": "b_1798731640115"
+        },
+        {
+          "url": "https://www.people.wf/",
+          "description": "",
+          "title": "人民云",
+          "icon": "/api/icon-proxy?host=www.people.wf",
+          "id": "b_1798731640116"
+        },
+        {
+          "url": "https://wap.ac/cart.php?a=view",
+          "description": "",
+          "title": "WAP",
+          "icon": "/api/icon-proxy?host=wap.ac",
+          "id": "b_1798731640117"
+        },
+        {
+          "url": "https://www.pasyun.com/",
+          "description": "",
+          "title": "帕斯云",
+          "icon": "/api/icon-proxy?host=www.pasyun.com",
+          "id": "b_1798731640118"
+        },
+        {
+          "url": "https://zhujiwiki.com/",
+          "description": "",
+          "title": "主机百科",
+          "icon": "/api/icon-proxy?host=zhujiwiki.com",
+          "id": "b_1798731640119"
+        },
+        {
+          "url": "https://digvps.com/",
+          "description": "",
+          "title": "VPS测评",
+          "icon": "/api/icon-proxy?host=digvps.com",
+          "id": "b_1798731640120"
+        },
+        {
+          "url": "https://legacyvps.com/scanidc?sort=price_monthly_asc",
+          "description": "",
+          "title": "VPS传家宝",
+          "icon": "/api/icon-proxy?host=legacyvps.com",
+          "id": "b_1798731640121"
+        },
+        {
+          "url": "https://kuxueyun.com/",
+          "description": "",
+          "title": "酷雪云",
+          "icon": "/api/icon-proxy?host=kuxueyun.com",
+          "id": "b_1798731640122"
+        },
+        {
+          "url": "https://56idc.net/",
+          "description": "",
+          "title": "56IDC",
+          "icon": "/api/icon-proxy?host=56idc.net",
+          "id": "b_1798731640123"
+        },
+        {
+          "url": "https://dash.fuckip.me/",
+          "description": "",
+          "title": "独角鲸",
+          "icon": "/api/icon-proxy?host=dash.fuckip.me",
+          "id": "b_1798731640124"
+        },
+        {
+          "url": "https://idc.888644.xyz/",
+          "description": "",
+          "title": "裸云",
+          "icon": "/api/icon-proxy?host=idc.888644.xyz",
+          "id": "b_1798731640125"
+        },
+        {
+          "url": "https://port.nomao.top/",
+          "description": "",
+          "title": "虚妄猫",
+          "icon": "/api/icon-proxy?host=port.nomao.top",
+          "id": "b_1798731640126"
+        },
+        {
+          "url": "https://flapjacks.it/",
+          "description": "",
+          "title": "迷你小鸡",
+          "icon": "/api/icon-proxy?host=flapjacks.it",
+          "id": "b_1798731640127"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "isHidden": false,
+      "title": "IP测试类",
+      "icon": "iconoir:internet",
+      "id": "c_1798731630005",
+      "bookmarks": [
+        {
+          "url": "https://ip.net.coffee/",
+          "description": "",
+          "title": "ip测试",
+          "icon": "/api/icon-proxy?host=ip.net.coffee",
+          "id": "b_1798731640128"
+        },
+        {
+          "url": "https://3.0.2.1/iq",
+          "description": "",
+          "title": "检测IP情报",
+          "icon": "/api/icon-proxy?host=3.0.2.1",
+          "id": "b_1798731640129"
+        },
+        {
+          "url": "https://freeproxydb.com/",
+          "description": "",
+          "title": "免费代理池",
+          "icon": "/api/icon-proxy?host=freeproxydb.com",
+          "id": "b_1798731640130"
+        },
+        {
+          "url": "https://www.ipinfo.cv/",
+          "description": "",
+          "title": "IP测试",
+          "icon": "/api/icon-proxy?host=www.ipinfo.cv",
+          "id": "b_1798731640131"
+        },
+        {
+          "url": "https://ping123.app/",
+          "description": "",
+          "title": "ip检测",
+          "icon": "/api/icon-proxy?host=ping123.app",
+          "id": "b_1798731640132"
+        },
+        {
+          "url": "https://ipip0.net/",
+          "description": "",
+          "title": "ip检测",
+          "icon": "/api/icon-proxy?host=ipip0.net",
+          "id": "b_1798731640133"
+        },
+        {
+          "url": "https://iprisk.top/",
+          "description": "",
+          "title": "ip检测",
+          "icon": "/api/icon-proxy?host=iprisk.top",
+          "id": "b_1798731640134"
+        },
+        {
+          "url": "https://dnsleaktest.com/",
+          "description": "",
+          "title": "DNS泄露检测",
+          "icon": "/api/icon-proxy?host=dnsleaktest.com",
+          "id": "b_1798731640135"
+        },
+        {
+          "url": "https://www.itdog.cn/ping/",
+          "description": "",
+          "title": "itdog",
+          "icon": "/api/icon-proxy?host=www.itdog.cn",
+          "id": "b_1798731640136"
+        },
+        {
+          "url": "https://browserleaks.com/dns",
+          "description": "",
+          "title": "DNS检测",
+          "icon": "/api/icon-proxy?host=browserleaks.com",
+          "id": "b_1798731640137"
+        },
+        {
+          "url": "https://whoer.net/zh",
+          "description": "",
+          "title": "DNS检测",
+          "icon": "/api/icon-proxy?host=whoer.net",
+          "id": "b_1798731640138"
+        },
+        {
+          "url": "https://www.browserscan.net/",
+          "description": "",
+          "title": "DNS检测",
+          "icon": "/api/icon-proxy?host=www.browserscan.net",
+          "id": "b_1798731640139"
+        },
+        {
+          "url": "https://ipleak.net/",
+          "description": "",
+          "title": "IP/DNS检测",
+          "icon": "/api/icon-proxy?host=ipleak.net",
+          "id": "b_1798731640140"
+        },
+        {
+          "url": "https://ippure.com/",
+          "description": "",
+          "title": "DNS检测",
+          "icon": "/api/icon-proxy?host=ippure.com",
+          "id": "b_1798731640141"
+        },
+        {
+          "url": "https://ip123.in/#search_ip",
+          "description": "",
+          "title": "IP权重查询",
+          "icon": "/api/icon-proxy?host=ip123.in",
+          "id": "b_1798731640142"
+        },
+        {
+          "url": "https://www.whois365.com/cn",
+          "description": "",
+          "title": "whois查询",
+          "icon": "/api/icon-proxy?host=www.whois365.com",
+          "id": "b_1798731640143"
+        },
+        {
+          "url": "https://iplark.com",
+          "description": "",
+          "title": "IP查询",
+          "icon": "/api/icon-proxy?host=iplark.com",
+          "id": "b_1798731640144"
+        },
+        {
+          "url": "https://www.dnscheck.tools/",
+          "description": "",
+          "title": "DNS查询",
+          "icon": "/api/icon-proxy?host=www.dnscheck.tools",
+          "id": "b_1798731640145"
+        },
+        {
+          "url": "https://www.diggui.com/",
+          "description": "",
+          "title": "DNS查询",
+          "icon": "/api/icon-proxy?host=www.diggui.com",
+          "id": "b_1798731640146"
+        },
+        {
+          "url": "https://ipchaxun.com/",
+          "description": "",
+          "title": "IP查询",
+          "icon": "/api/icon-proxy?host=ipchaxun.com",
+          "id": "b_1798731640147"
+        },
+        {
+          "url": "https://ipcheck.ing/#/",
+          "description": "",
+          "title": "IP检查",
+          "icon": "/api/icon-proxy?host=ipcheck.ing",
+          "id": "b_1798731640148"
+        },
+        {
+          "url": "https://www.tcptest.cn/",
+          "description": "",
+          "title": "TCP测试",
+          "icon": "/api/icon-proxy?host=www.tcptest.cn",
+          "id": "b_1798731640149"
+        },
+        {
+          "url": "https://speed.cloudflare.com/",
+          "description": "",
+          "title": "CF测速",
+          "icon": "/api/icon-proxy?host=speed.cloudflare.com",
+          "id": "b_1798731640150"
+        },
+        {
+          "url": "https://aptx.ltd/",
+          "description": "",
+          "title": "公共DNS",
+          "icon": "/api/icon-proxy?host=aptx.ltd",
+          "id": "b_1798731640151"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "isHidden": false,
+      "title": "邮箱",
+      "icon": "iconoir:internet",
+      "id": "c_1798731630006",
+      "bookmarks": [
+        {
+          "url": "https://gmx.com",
+          "description": "",
+          "title": "gmx邮箱",
+          "icon": "/api/icon-proxy?host=gmx.com",
+          "id": "b_1798731640152"
+        },
+        {
+          "url": "https://proton.me/mail",
+          "description": "",
+          "title": "proton",
+          "icon": "/api/icon-proxy?host=proton.me",
+          "id": "b_1798731640153"
+        },
+        {
+          "url": "https://email.572349.qzz.io/",
+          "description": "",
+          "title": "我的邮箱",
+          "icon": "/api/icon-proxy?host=email.572349.qzz.io",
+          "id": "b_1798731640154"
+        },
+        {
+          "url": "https://mail.td/zh",
+          "description": "",
+          "title": "临时邮箱",
+          "icon": "/api/icon-proxy?host=mail.td",
+          "id": "b_1798731640155"
+        },
+        {
+          "url": "https://mail.qq.com",
+          "description": "",
+          "title": "QQ邮箱",
+          "icon": "/api/icon-proxy?host=mail.qq.com",
+          "id": "b_1798731640156"
+        },
+        {
+          "url": "https://mail.163.com",
+          "description": "",
+          "title": "163邮箱",
+          "icon": "/api/icon-proxy?host=mail.163.com",
+          "id": "b_1798731640157"
+        },
+        {
+          "url": "https://live.com",
+          "description": "",
+          "title": "outlook邮箱",
+          "icon": "/api/icon-proxy?host=live.com",
+          "id": "b_1798731640158"
+        },
+        {
+          "url": "https://mail.cx/zh/",
+          "description": "",
+          "title": "临时邮箱",
+          "icon": "/api/icon-proxy?host=mail.cx",
+          "id": "b_1798731640159"
+        },
+        {
+          "url": "https://nige.eu.org/",
+          "description": "",
+          "title": "临时邮箱",
+          "icon": "/api/icon-proxy?host=nige.eu.org",
+          "id": "b_1798731640160"
+        },
+        {
+          "url": "https://www.emailnator.com/",
+          "description": "",
+          "title": "临时邮箱",
+          "icon": "/api/icon-proxy?host=www.emailnator.com",
+          "id": "b_1798731640161"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "isHidden": false,
+      "title": "CF学习相关",
+      "icon": "iconoir:internet",
+      "id": "c_1798731630007",
+      "bookmarks": [
+        {
+          "url": "https://gist.githubusercontent.com/iryansoul/6cf8133542c68fb656b540d93656d414/raw/e498fef3837e4a3f24e6e57970399a73922784dd/openclash.ini",
+          "description": "",
+          "title": "我自己的订阅",
+          "icon": "/api/icon-proxy?host=gist.githubusercontent.com",
+          "id": "b_1798731640162"
+        },
+        {
+          "url": "https://twj0.github.io/blog/2026/02/18/34%E5%8D%B0%E5%BA%A6nat%E5%B0%8F%E9%B8%A1%E6%90%AD%E5%BB%BA%E7%AE%80%E5%8D%95%E8%8A%82%E7%82%B9/",
+          "description": "",
+          "title": "教程",
+          "icon": "/api/icon-proxy?host=twj0.github.io",
+          "id": "b_1798731640163"
+        },
+        {
+          "url": "https://apepine.com/archives/848",
+          "description": "",
+          "title": "元NAT小鸡完整教程",
+          "icon": "/api/icon-proxy?host=apepine.com",
+          "id": "b_1798731640164"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bulianglin/demo/main/nodnsleak.ini",
+          "description": "",
+          "title": "不良林DNS",
+          "icon": "/api/icon-proxy?host=raw.githubusercontent.com",
+          "id": "b_1798731640165"
+        },
+        {
+          "url": "https://dingyue.xiaonuomi.ie.eu.org/",
+          "description": "",
+          "title": "订阅",
+          "icon": "/api/icon-proxy?host=dingyue.xiaonuomi.ie.eu.org",
+          "id": "b_1798731640166"
+        },
+        {
+          "url": "https://zhuanhuan.xiaonuomi.ie.eu.org/",
+          "description": "",
+          "title": "转换",
+          "icon": "/api/icon-proxy?host=zhuanhuan.xiaonuomi.ie.eu.org",
+          "id": "b_1798731640167"
+        },
+        {
+          "url": "https://qc777.xiaonuomi.ie.eu.org/login",
+          "description": "",
+          "title": "BPB",
+          "icon": "/api/icon-proxy?host=qc777.xiaonuomi.ie.eu.org",
+          "id": "b_1798731640168"
+        },
+        {
+          "url": "https://blog.iamsjy.com/2022/01/30/enable-ipv6-only-vps-to-access-ipv4-network/",
+          "description": "",
+          "title": "使 IPv6 Only VPS 能访问 IPv4 网络",
+          "icon": "/api/icon-proxy?host=blog.iamsjy.com",
+          "id": "b_1798731640169"
+        },
+        {
+          "url": "https://stock.hostmonit.com/CloudFlareYes",
+          "description": "",
+          "title": "CY优选",
+          "icon": "/api/icon-proxy?host=stock.hostmonit.com",
+          "id": "b_1798731640170"
+        },
+        {
+          "url": "https://bestcf.pages.dev/",
+          "description": "",
+          "title": "cloudflare EDT导航",
+          "icon": "/api/icon-proxy?host=bestcf.pages.dev",
+          "id": "b_1798731640171"
+        },
+        {
+          "url": "https://zstaticcdn.com/nodes",
+          "description": "",
+          "title": "CDN调度中心",
+          "icon": "/api/icon-proxy?host=zstaticcdn.com",
+          "id": "b_1798731640172"
+        },
+        {
+          "url": "https://cf.090227.xyz/",
+          "description": "",
+          "title": "CF优选域名",
+          "icon": "/api/icon-proxy?host=cf.090227.xyz",
+          "id": "b_1798731640173"
+        },
+        {
+          "url": "https://playfulsoul.net/zh/blog/2024/02/01/%e5%88%a9%e7%94%a8worker%e9%83%a8%e7%bd%b2vless-%e4%bc%98%e9%80%89cf%e5%8f%8d%e4%bb%a3%e5%9f%9f%e5%90%8d%e5%92%8c%e8%87%aa%e9%80%89%e4%bc%98%e9%80%89ip-%e7%a6%81%e6%ad%a2ip%e4%b9%b1%e8%b7%b3-%e8%a7%a3/#google_vignette",
+          "description": "",
+          "title": "CF优选",
+          "icon": "/api/icon-proxy?host=playfulsoul.net",
+          "id": "b_1798731640174"
+        },
+        {
+          "url": "https://www.linzefeng.top/index.php/2024/08/06/%E5%85%B3%E4%BA%8Ecf%E7%9A%84%E4%BC%98%E9%80%89ip%EF%BC%88saas%E8%87%AA%E5%AE%9A%E4%B9%89%E4%B8%BB%E6%9C%BA%E5%9B%9E%E6%BA%90%EF%BC%89/",
+          "description": "",
+          "title": "CF优选",
+          "icon": "/api/icon-proxy?host=www.linzefeng.top",
+          "id": "b_1798731640175"
+        },
+        {
+          "url": "https://blog.devbiu.com/archives/160/",
+          "description": "",
+          "title": "CF优选",
+          "icon": "/api/icon-proxy?host=blog.devbiu.com",
+          "id": "b_1798731640176"
+        },
+        {
+          "url": "https://www.haoyep.com/posts/cf-bpb-vpn/",
+          "description": "",
+          "title": "BPB",
+          "icon": "/api/icon-proxy?host=www.haoyep.com",
+          "id": "b_1798731640177"
+        },
+        {
+          "url": "https://org.hidns.vip/",
+          "description": "",
+          "title": "CF反代可用性检查",
+          "icon": "/api/icon-proxy?host=org.hidns.vip",
+          "id": "b_1798731640178"
+        },
+        {
+          "url": "https://www.cloudflare-cn.com/ips/",
+          "description": "",
+          "title": "IP地址范围",
+          "icon": "/api/icon-proxy?host=www.cloudflare-cn.com",
+          "id": "b_1798731640179"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "isHidden": false,
+      "title": "各种小店",
+      "icon": "iconoir:internet",
+      "id": "c_1798731630008",
+      "bookmarks": [
+        {
+          "url": "https://sms-activate.org/cn",
+          "description": "",
+          "title": "SMS",
+          "icon": "/api/icon-proxy?host=sms-activate.org",
+          "id": "b_1798731640180"
+        },
+        {
+          "url": "https://v1.uzhika.com/links/59190462",
+          "description": "",
+          "title": "卡密",
+          "icon": "/api/icon-proxy?host=v1.uzhika.com",
+          "id": "b_1798731640181"
+        },
+        {
+          "url": "https://xintaikeji.eu.org/",
+          "description": "",
+          "title": "卡密",
+          "icon": "/api/icon-proxy?host=xintaikeji.eu.org",
+          "id": "b_1798731640182"
+        },
+        {
+          "url": "https://www.pifaid.com/",
+          "description": "",
+          "title": "苹果ID",
+          "icon": "/api/icon-proxy?host=www.pifaid.com",
+          "id": "b_1798731640183"
+        },
+        {
+          "url": "https://shop.owo233.xyz/",
+          "description": "",
+          "title": "清风阁",
+          "icon": "/api/icon-proxy?host=shop.owo233.xyz",
+          "id": "b_1798731640184"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "isHidden": false,
+      "title": "计算题生成",
+      "icon": "iconoir:internet",
+      "id": "c_1798731630009",
+      "bookmarks": [
+        {
+          "url": "http://www.kebendashi.com/",
+          "description": "",
+          "title": "课本大师",
+          "icon": "/api/icon-proxy?host=www.kebendashi.com",
+          "id": "b_1798731640185"
+        },
+        {
+          "url": "https://www.dayin.page/",
+          "description": "",
+          "title": "习题打印",
+          "icon": "/api/icon-proxy?host=www.dayin.page",
+          "id": "b_1798731640186"
+        },
+        {
+          "url": "https://math-generator.hongton.com/zh-hans/index.html",
+          "description": "",
+          "title": "加减法生成",
+          "icon": "/api/icon-proxy?host=math-generator.hongton.com",
+          "id": "b_1798731640187"
+        },
+        {
+          "url": "https://free.dayin.page/",
+          "description": "",
+          "title": "习题生成",
+          "icon": "/api/icon-proxy?host=free.dayin.page",
+          "id": "b_1798731640188"
+        },
+        {
+          "url": "https://kiddoleap.com/c/worksheet-generator",
+          "description": "",
+          "title": "习题打印生成器",
+          "icon": "/api/icon-proxy?host=kiddoleap.com",
+          "id": "b_1798731640189"
+        },
+        {
+          "url": "https://zh.numberempire.com/",
+          "description": "",
+          "title": "数字帝国",
+          "icon": "/api/icon-proxy?host=zh.numberempire.com",
+          "id": "b_1798731640190"
+        },
+        {
+          "url": "https://www.ywmfb.com/math/numfenjie",
+          "description": "",
+          "title": "数学题自动生成",
+          "icon": "/api/icon-proxy?host=www.ywmfb.com",
+          "id": "b_1798731640191"
+        },
+        {
+          "url": "https://yunz.orzy.top/exercise/math/decomposition-combination",
+          "description": "",
+          "title": "分解与组合",
+          "icon": "/api/icon-proxy?host=yunz.orzy.top",
+          "id": "b_1798731640192"
+        },
+        {
+          "url": "https://kiddosheet.cn/decompose-ten-generator",
+          "description": "",
+          "title": "免费10以内的分解与组合",
+          "icon": "/api/icon-proxy?host=kiddosheet.cn",
+          "id": "b_1798731640193"
+        },
+        {
+          "url": "https://young.hao.360.com/mathpaper",
+          "description": "",
+          "title": "口算自动生成",
+          "icon": "/api/icon-proxy?host=young.hao.360.com",
+          "id": "b_1798731640194"
+        },
+        {
+          "url": "https://jesus.xin/",
+          "description": "",
+          "title": "在线计算题生成",
+          "icon": "/api/icon-proxy?host=jesus.xin",
+          "id": "b_1798731640195"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "isHidden": false,
+      "title": "AI",
+      "icon": "iconoir:internet",
+      "id": "c_1798731630010",
+      "bookmarks": [
+        {
+          "url": "https://agent.teleai.com.cn/teleagent",
+          "description": "",
+          "title": "天翼免费电脑",
+          "icon": "/api/icon-proxy?host=agent.teleai.com.cn",
+          "id": "b_1798731640196"
+        },
+        {
+          "url": "https://chatanywhere.tech/console/overview",
+          "description": "",
+          "title": "chatanywhere",
+          "icon": "/api/icon-proxy?host=chatanywhere.tech",
+          "id": "b_1798731640197"
+        },
+        {
+          "url": "https://api.tokentoken.bond/",
+          "description": "",
+          "title": "公益站",
+          "icon": "/api/icon-proxy?host=api.tokentoken.bond",
+          "id": "b_1798731640198"
+        },
+        {
+          "url": "https://xiaoyi.loc.cc/",
+          "description": "",
+          "title": "pdnl",
+          "icon": "/api/icon-proxy?host=xiaoyi.loc.cc",
+          "id": "b_1798731640199"
+        },
+        {
+          "url": "https://www.aiknow.cc/",
+          "description": "",
+          "title": "AI搜索工具",
+          "icon": "/api/icon-proxy?host=www.aiknow.cc",
+          "id": "b_1798731640200"
+        },
+        {
+          "url": "https://payment.xxxxo.bond/",
+          "description": "",
+          "title": "Fate额度兑换",
+          "icon": "/api/icon-proxy?host=payment.xxxxo.bond",
+          "id": "b_1798731640201"
+        },
+        {
+          "url": "https://fate.xxxxa.art/profile",
+          "description": "",
+          "title": "fate",
+          "icon": "/api/icon-proxy?host=fate.xxxxa.art",
+          "id": "b_1798731640202"
+        },
+        {
+          "url": "https://link.hcnsec.cn/",
+          "description": "",
+          "title": "AI中转站",
+          "icon": "/api/icon-proxy?host=link.hcnsec.cn",
+          "id": "b_1798731640203"
+        },
+        {
+          "url": "https://fatenewapi.xxxxo.bond/",
+          "description": "",
+          "title": "Fate",
+          "icon": "/api/icon-proxy?host=fatenewapi.xxxxo.bond",
+          "id": "b_1798731640204"
+        },
+        {
+          "url": "https://api.hcnsec.cn/",
+          "description": "",
+          "title": "新疆幻城网安科技公益大模型API网关",
+          "icon": "/api/icon-proxy?host=api.hcnsec.cn",
+          "id": "b_1798731640205"
+        },
+        {
+          "url": "https://monkeycode.starorbit.cloud/",
+          "description": "",
+          "title": "免费服务器，每3天登陆一次",
+          "icon": "/api/icon-proxy?host=monkeycode.starorbit.cloud",
+          "id": "b_1798731640206"
+        },
+        {
+          "url": "https://www.achai.cc/",
+          "description": "",
+          "title": "阿柴AI",
+          "icon": "/api/icon-proxy?host=www.achai.cc",
+          "id": "b_1798731640207"
+        },
+        {
+          "url": "https://www.nodebits.xyz/#shops",
+          "description": "",
+          "title": "AI小店",
+          "icon": "/api/icon-proxy?host=www.nodebits.xyz",
+          "id": "b_1798731640208"
+        },
+        {
+          "url": "https://7x.hk/",
+          "description": "",
+          "title": "7倍算力",
+          "icon": "/api/icon-proxy?host=7x.hk",
+          "id": "b_1798731640209"
+        },
+        {
+          "url": "https://ai.image.dahanxingbang.com/",
+          "description": "",
+          "title": "AI生图",
+          "icon": "/api/icon-proxy?host=ai.image.dahanxingbang.com",
+          "id": "b_1798731640210"
+        },
+        {
+          "url": "https://openrouter.ai/",
+          "description": "",
+          "title": "openrouter",
+          "icon": "/api/icon-proxy?host=openrouter.ai",
+          "id": "b_1798731640211"
+        },
+        {
+          "url": "https://api.airforce/",
+          "description": "",
+          "title": "空军",
+          "icon": "/api/icon-proxy?host=api.airforce",
+          "id": "b_1798731640212"
+        },
+        {
+          "url": "https://aidh.li/",
+          "description": "",
+          "title": "AI导航",
+          "icon": "/api/icon-proxy?host=aidh.li",
+          "id": "b_1798731640213"
+        },
+        {
+          "url": "https://ai.nodeloc.com/",
+          "description": "",
+          "title": "nodeAI",
+          "icon": "/api/icon-proxy?host=ai.nodeloc.com",
+          "id": "b_1798731640214"
+        },
+        {
+          "url": "https://api.mytokenland.com/",
+          "description": "",
+          "title": "算力岛",
+          "icon": "/api/icon-proxy?host=api.mytokenland.com",
+          "id": "b_1798731640215"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "isHidden": false,
+      "title": "护士类",
+      "icon": "iconoir:internet",
+      "id": "c_1798731630011",
+      "bookmarks": [
+        {
+          "url": "https://www.cmechina.net/",
+          "description": "",
+          "title": "好医生教育培训",
+          "icon": "/api/icon-proxy?host=www.cmechina.net",
+          "id": "b_1798731640216"
+        },
+        {
+          "url": "https://www.21wecan.com/",
+          "description": "",
+          "title": "国家卫生健康委人才交流服务中心",
+          "icon": "/api/icon-proxy?host=www.21wecan.com",
+          "id": "b_1798731640217"
+        },
+        {
+          "url": "https://www.xjyxjyw.com/",
+          "description": "",
+          "title": "新疆医学教育网",
+          "icon": "/api/icon-proxy?host=www.xjyxjyw.com",
+          "id": "b_1798731640218"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "isHidden": false,
+      "title": "3D打印素材",
+      "icon": "iconoir:internet",
+      "id": "c_1798731630012",
+      "bookmarks": [
+        {
+          "url": "https://ochafik.com/openscad2",
+          "description": "",
+          "title": "3D打印预览",
+          "icon": "/api/icon-proxy?host=ochafik.com",
+          "id": "b_1798731640219"
+        },
+        {
+          "url": "https://www.crealitycloud.cn/",
+          "description": "",
+          "title": "创想云",
+          "icon": "/api/icon-proxy?host=www.crealitycloud.cn",
+          "id": "b_1798731640220"
+        },
+        {
+          "url": "https://makerworld.com.cn/zh",
+          "description": "",
+          "title": "3D打印素材网",
+          "icon": "/api/icon-proxy?host=makerworld.com.cn",
+          "id": "b_1798731640221"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "isHidden": false,
+      "title": "网盘解析",
+      "icon": "iconoir:internet",
+      "id": "c_1798731630013",
+      "bookmarks": [
+        {
+          "url": "https://yunlianguanjia.cn/",
+          "description": "",
+          "title": "云盘下载",
+          "icon": "/api/icon-proxy?host=yunlianguanjia.cn",
+          "id": "b_1798731640222"
+        },
+        {
+          "url": "https://jx.kuaidown.top/user/parse",
+          "description": "",
+          "title": "急下",
+          "icon": "/api/icon-proxy?host=jx.kuaidown.top",
+          "id": "b_1798731640223"
+        },
+        {
+          "url": "https://189.qaiu.top/",
+          "description": "",
+          "title": "多云管理平台",
+          "icon": "/api/icon-proxy?host=189.qaiu.top",
+          "id": "b_1798731640224"
+        }
+      ]
+    }
+  ],
   "widgets": [
     {
       "id": "w_default_clock",
@@ -51,5 +1737,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798731964838
+  "updatedAt": 1798732245676
 }
