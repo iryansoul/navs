@@ -27,24 +27,7 @@
     "cardWidth": 240,
     "bookmarkPageSize": 20
   },
-  "categories": [
-    {
-      "title": "常用论坛",
-      "icon": "iconoir:internet",
-      "isHidden": false,
-      "layout": "card",
-      "id": "c_1798731575120",
-      "bookmarks": [
-        {
-          "url": "https://openwrt.ai/?target=x86%2F64&id=generic",
-          "description": "Openwrt固件",
-          "title": "Openwrt固件",
-          "icon": "/api/icon-proxy?host=openwrt.ai",
-          "id": "b_1798731612860"
-        }
-      ]
-    }
-  ],
+  "categories": [],
   "widgets": [
     {
       "id": "w_default_clock",
@@ -68,5 +51,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798731612860
+  "updatedAt": 1798731964838
 }
