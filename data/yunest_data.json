@@ -41,7 +41,7 @@
     },
     {
       "title": "Search",
-      "size": "2x1",
+      "size": "2x2",
       "widgetType": "search",
       "showBackground": false,
       "wrapLine": false,
@@ -51,5 +51,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798714188273
+  "updatedAt": 1798714196751
 }
