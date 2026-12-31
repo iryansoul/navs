@@ -21,7 +21,7 @@
     "widgetAlignment": "center",
     "widgetBackground": false,
     "showWeather": true,
-    "weatherLocation": "北京",
+    "weatherLocation": "阿克苏",
     "weatherTransparent": true,
     "cardHeight": 80,
     "cardWidth": 240,
@@ -51,5 +51,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798714213839
+  "updatedAt": 1798714246734
 }
