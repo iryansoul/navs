@@ -44,12 +44,12 @@
       "size": "4x1",
       "widgetType": "search",
       "showBackground": false,
-      "wrapLine": false,
+      "wrapLine": true,
       "itemType": "widget",
       "url": "",
       "icon": "",
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798714200439
+  "updatedAt": 1798714204951
 }
