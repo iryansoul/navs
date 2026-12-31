@@ -279,7 +279,7 @@
       "layout": "card",
       "isHidden": false,
       "title": "云服务类",
-      "icon": "iconoir:internet",
+      "icon": "iconoir:cloud",
       "id": "c_1798731630002",
       "bookmarks": [
         {
@@ -1737,5 +1737,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798733262944
+  "updatedAt": 1798733286148
 }
