@@ -957,7 +957,7 @@
       "layout": "card",
       "isHidden": false,
       "title": "IP测试类",
-      "icon": "iconoir:internet",
+      "icon": "iconoir:activity",
       "id": "c_1798731630005",
       "bookmarks": [
         {
@@ -1134,7 +1134,7 @@
       "layout": "card",
       "isHidden": false,
       "title": "邮箱",
-      "icon": "iconoir:internet",
+      "icon": "iconoir:mail",
       "id": "c_1798731630006",
       "bookmarks": [
         {
@@ -1213,7 +1213,7 @@
       "layout": "card",
       "isHidden": false,
       "title": "CF学习相关",
-      "icon": "iconoir:internet",
+      "icon": "iconoir:globe",
       "id": "c_1798731630007",
       "bookmarks": [
         {
@@ -1737,5 +1737,5 @@
       "id": "w_1798714185615"
     }
   ],
-  "updatedAt": 1798733306820
+  "updatedAt": 1798733342501
 }
